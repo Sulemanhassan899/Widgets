@@ -1,0 +1,4 @@
+enum AuthenticationProvider{
+  google,
+  email
+}
